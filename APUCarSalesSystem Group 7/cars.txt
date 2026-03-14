@@ -1,0 +1,3 @@
+1,New,Mitsubishi,2024,9000,yes,The salesman was kinda stinky,not available,s,c,3,The customer was very polite
+2,Old,Toyota,2019,4000,yes,N/A,not available,s,c,1,N/A
+4,eer,ev,2332,23332,yes,tester,not available,s,c,N/A,haha

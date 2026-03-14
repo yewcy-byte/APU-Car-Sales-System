@@ -1,0 +1,3 @@
+a,a,a,staff,approved
+s,s,s,salesman,approved
+c,c,c,customer,approved
